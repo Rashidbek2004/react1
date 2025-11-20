@@ -1,0 +1,13 @@
+h1 {
+  color: aqua;
+  border-bottom: 2px solid gray;
+  text-align: center;
+  text-transform: uppercase;
+ }
+
+
+h1:hover{
+  background-color: orange;
+  border-top-left-radius: 25px;
+  border-bottom-right-radius: 25px;
+}
